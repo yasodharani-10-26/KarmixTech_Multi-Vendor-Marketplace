@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Vendor Marketplace",
+  "description": "A high-performance full-stack multi-vendor marketplace platform where vendors can manage products, order flows, payments, and customer conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
